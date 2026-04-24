@@ -1,3 +1,6 @@
+<img width="1366" height="768" alt="Screenshot (187)" src="https://github.com/user-attachments/assets/805df7db-12c9-4e92-a423-c162f5b6fe11" />
+<img width="1366" height="768" alt="Screenshot (188)" src="https://github.com/user-attachments/assets/a082f686-2fdb-49b5-80f3-50a2a93f63bf" />
+<img width="1366" height="768" alt="Screenshot (189)" src="https://github.com/user-attachments/assets/ed88d22f-3cd0-4941-95aa-e3a764a06881" />
 # 🏥 Hospital Appointment System
 
 Full-stack app with **React + Node.js + MongoDB**
